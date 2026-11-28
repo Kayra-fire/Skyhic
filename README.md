@@ -1,7 +1,6 @@
 <img width="2529" height="1365" alt="oyundan görsel 1" src="https://github.com/user-attachments/assets/87b63665-78f8-4143-84de-700ce3d8d671" />
 <img width="2499" height="1352" alt="oyudnan görsel 2" src="https://github.com/user-attachments/assets/9861ff96-7389-4ad8-bac7-59e436ac676a" />
-<img width="2529" height="1365" alt="oyundan görsel 1" src="https://github.com/user-attachments/assets/3003f185-0e83-4922-b84a-31198ec5c5b7" />
-<img width="2499" height="1352" alt="oyudnan görsel 2" src="https://github.com/user-attachments/assets/abd59139-302e-4e09-9f9e-d015d222a055" />
+
 # Skyhic
 A Java-based sandbox game featuring combat, NPCs, and exploration mechanics.
 Skyhic V20
